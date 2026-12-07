@@ -43,7 +43,7 @@ if (Date.now() >= adventStarts && Date.now() < adventEnds) {
     document.body.classList.add("advent-intro-open");
     pageSections.forEach(section => { section.inert = true; });
     adventSkip.focus();
-    adventIntroTimer = setTimeout(closeAdventIntro, 8000);
+    adventIntroTimer = setTimeout(closeAdventIntro, 10000);
     adventSkip.addEventListener("click", closeAdventIntro);
   }
   checkAdventExpiry();
