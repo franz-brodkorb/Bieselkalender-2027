@@ -9,14 +9,37 @@
   <link rel="stylesheet" href="style.css">
   <script src="config.js" defer></script>
   <script src="site.js" defer></script>
+  <script src="advent.js" defer></script>
 </head>
 <body>
+  <div id="advent-intro" class="advent-intro" role="dialog" aria-modal="true" aria-labelledby="advent-title" hidden>
+    <div class="advent-snow" aria-hidden="true">✦　❄　✧　❅　✦　❄　✧　❅　✦</div>
+    <button class="advent-skip" type="button">Überspringen ×</button>
+    <div class="advent-scene">
+      <p class="advent-kicker">✧ &nbsp; EIN KLEINES ADVENTSGEHEIMNIS &nbsp; ✧</p>
+      <div class="door-frame" aria-hidden="true">
+        <div class="door-glow"><span class="door-number">8</span></div>
+        <div class="door"><span class="door-ornament">❧ ✦ ❧</span><span class="door-wreath">✧<br>❦<br>✧</span><span class="door-knob"></span><span class="door-bottom">❧ ✦ ❧</span></div>
+      </div>
+      <div class="advent-offer">
+        <div class="offer-ornament" aria-hidden="true">❦ ✧ ❦</div>
+        <h2 id="advent-title">Exklusiv und nur heute:<br><em>5% auf das gesamte<br>Kalender-Sortiment!</em></h2>
+        <p>Nur für Liebherr-Mitarbeiter mit Tools-Adventskalender!</p>
+        <div class="offer-ornament" aria-hidden="true">❧ ✦ ❧</div>
+      </div>
+    </div>
+  </div>
   <header class="topbar wrap">
     <a class="brand" href="#start" aria-label="Bieselkalender, zum Anfang"><span class="brand-mark">✳</span> BIESEL<span>KALENDER</span></a>
     <a class="top-link" href="#bestellen">Kalender bestellen <span aria-hidden="true">↗</span></a>
   </header>
 
   <main id="start">
+    <aside id="advent-banner" class="advent-banner" hidden>
+      <span aria-hidden="true">✦ ❄ ✦</span>
+      <p>Exklusiv und nur heute: <strong>5% auf das gesamte Kalender-Sortiment!</strong><small>Nur für Liebherr-Mitarbeiter mit Tools-Adventskalender!</small></p>
+      <span aria-hidden="true">✦ ❄ ✦</span>
+    </aside>
     <section class="hero wrap">
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-line"></span> EIN JAHR VOLLER AUGENBLICKE</p>
