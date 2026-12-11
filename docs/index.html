@@ -5,109 +5,102 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#183c38">
-  <meta name="description" content="Ein kleiner Vorgeschmack auf den Bieselkalender 2027.">
-  <title>Bieselkalender 2027</title>
+  <meta name="description" content="Die Bestellübersicht für den Bieselkalender 2027.">
+  <title>Bieselkalender 2027 – Bestellübersicht</title>
   <link rel="stylesheet" href="style.css">
-  <script src="config.js" defer></script>
-  <script src="site.js" defer></script>
-  <script src="advent.js" defer></script>
+  <link rel="stylesheet" href="orders.css">
+  <script src="orders.js" defer></script>
 </head>
 <body>
-  <div id="advent-intro" class="advent-intro" role="dialog" aria-modal="true" aria-labelledby="advent-title" hidden>
-    <div class="advent-snow" aria-hidden="true">✦　❄　✧　❅　✦　❄　✧　❅　✦</div>
-    <button class="advent-skip" type="button">Überspringen ×</button>
-    <div class="advent-scene">
-      <p class="advent-kicker">✧ &nbsp; EIN KLEINES ADVENTSGEHEIMNIS &nbsp; ✧</p>
-      <div class="door-frame" aria-hidden="true">
-        <div class="door-glow"><span class="door-number">8</span></div>
-        <div class="door"><span class="door-ornament">❧ ✦ ❧</span><span class="door-wreath">✧<br>❦<br>✧</span><span class="door-knob"></span><span class="door-bottom">❧ ✦ ❧</span></div>
-      </div>
-      <div class="advent-offer">
-        <div class="offer-ornament" aria-hidden="true">❦ ✧ ❦</div>
-        <h2 id="advent-title">Exklusiv und nur heute:<br><em>5% auf das gesamte<br>Kalender-Sortiment!</em></h2>
-        <p>Nur für Liebherr-Mitarbeiter mit Tools-Adventskalender!</p>
-        <div class="offer-ornament" aria-hidden="true">❧ ✦ ❧</div>
-      </div>
-    </div>
-  </div>
   <header class="topbar wrap">
     <a class="brand" href="#start" aria-label="Bieselkalender, zum Anfang"><span class="brand-mark">✳</span> BIESEL<span>KALENDER</span></a>
-    <a class="top-link" href="#bestellen">Kalender bestellen <span aria-hidden="true">↗</span></a>
+    <a class="top-link" href="#bezahlen">Zur Bezahlung <span aria-hidden="true">↗</span></a>
   </header>
 
   <main id="start">
-    <aside id="advent-banner" class="advent-banner" hidden>
-      <span aria-hidden="true">✦ ❄ ✦</span>
-      <p>Exklusiv und nur heute: <strong>5% auf das gesamte Kalender-Sortiment!</strong><small>Nur für Liebherr-Mitarbeiter mit Tools-Adventskalender!</small></p>
-      <span aria-hidden="true">✦ ❄ ✦</span>
-    </aside>
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> EIN JAHR VOLLER AUGENBLICKE</p>
-        <h1>Inspirationen zum<br><em>Bieseln</em><br>Das ganze Jahr.</h1>
-        <p class="intro">Fürs Klo, den Esstisch oder überall, wo man manchal das gefühl hat, dass es nicht läuft.</p>
-        <a class="button button-light" href="#bestellen">Ich bin dabei <span aria-hidden="true">↗</span></a>
-        <a class="hero-link" href="#vorschau">Erst mal reinschauen <span aria-hidden="true">↓</span></a>
+    <section class="summary-hero wrap">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-line"></span> DIE LISTE IST ZU. DIE VORFREUDE OFFEN.</p>
+        <h1>Dein Platz<br>an der Wand<br>ist <em>gesichert.</em></h1>
+        <p class="intro">Die Bestellung ist eingegangen – dein Prachtexemplar ist unterwegs, wenn du in der Liste stehst. Der Bestellschluss ist vorbei, die Vorfreude fängt gerade erst an!</p>
+        <a class="button button-light" href="#liste">Bin ich dabei? <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="hero-art" aria-label="Vorschau der Titelseite">
+      <div class="summary-art" aria-label="Titelseite des Bieselkalenders">
         <div class="sun" aria-hidden="true"></div>
-        <div class="hero-photo"><img src="preview/seite-01.jpg" alt="Titelseite des Bieselkalenders 2027"></div>
-        <span class="art-label">FÜR DICH &amp; DEINE WAND</span>
-        <span class="art-year">20<br>27<span>.</span></span>
-      </div>
-      <div class="hero-bottom"><span>FÜR DIE SCHÖNEN TAGE DAZWISCHEN</span><span>↙ &nbsp; SCROLL MAL RUNTER</span></div>
-    </section>
-
-    <section class="details wrap" aria-label="Bestelldetails">
-      <div><span class="detail-number">01 /</span><p>DER KALENDER</p><strong>Bieselkalender 2027</strong></div>
-      <div><span class="detail-number">02 /</span><p>DER PREIS</p><strong>Je nach Anzahl der gesamt-Bestellungen, vermutlich ca. 5-7€</strong></div>
-      <div><span class="detail-number">03 /</span><p>BESTELLSCHLUSS</p><strong>09.12.2026</strong></div>
-    </section>
-
-    <section class="gallery-section" id="vorschau">
-      <div class="wrap">
-        <div class="section-heading">
-          <div><p class="eyebrow dark"><span class="eyebrow-line"></span> EIN KLEINER VORGESCHMACK</p><h2>Seite für Seite<br><em>durchs Jahr.</em></h2></div>
-          <p>14 Seiten voller Lieblingsmomente.<br>Die Bilder zeigen bewusst nur eine kleine Vorschau.</p>
-        </div>
-        <div class="gallery">
-          <figure><img src="preview/seite-01.jpg" alt="Kalendervorschau Seite 1"><figcaption><span>01</span> TITEL</figcaption></figure>
-          <figure><img src="preview/seite-02.jpg" alt="Kalendervorschau Seite 2"><figcaption><span>02</span> JANUAR</figcaption></figure>
-          <figure><img src="preview/seite-03.jpg" alt="Kalendervorschau Seite 3"><figcaption><span>03</span> FEBRUAR</figcaption></figure>
-          <figure><img src="preview/seite-04.jpg" alt="Kalendervorschau Seite 4"><figcaption><span>04</span> MÄRZ</figcaption></figure>
-          <figure><img src="preview/seite-05.jpg" alt="Kalendervorschau Seite 5"><figcaption><span>05</span> APRIL</figcaption></figure>
-          <figure><img src="preview/seite-06.jpg" alt="Kalendervorschau Seite 6"><figcaption><span>06</span> MAI</figcaption></figure>
-          <figure><img src="preview/seite-07.jpg" alt="Kalendervorschau Seite 7"><figcaption><span>07</span> JUNI</figcaption></figure>
-          <figure><img src="preview/seite-08.jpg" alt="Kalendervorschau Seite 8"><figcaption><span>08</span> JULI</figcaption></figure>
-          <figure><img src="preview/seite-09.jpg" alt="Kalendervorschau Seite 9"><figcaption><span>09</span> AUGUST</figcaption></figure>
-          <figure><img src="preview/seite-10.jpg" alt="Kalendervorschau Seite 10"><figcaption><span>10</span> SEPTEMBER</figcaption></figure>
-          <figure><img src="preview/seite-11.jpg" alt="Kalendervorschau Seite 11"><figcaption><span>11</span> OKTOBER</figcaption></figure>
-          <figure><img src="preview/seite-12.jpg" alt="Kalendervorschau Seite 12"><figcaption><span>12</span> NOVEMBER</figcaption></figure>
-          <figure><img src="preview/seite-13.jpg" alt="Kalendervorschau Seite 13"><figcaption><span>13</span> DEZEMBER</figcaption></figure>
-          <figure><img src="preview/seite-14.jpg" alt="Kalendervorschau Seite 14"><figcaption><span>14</span> ZUM SCHLUSS</figcaption></figure>
-        </div>
-        <p class="gallery-note">KLEINE VORSCHAU. GROSSE VORFREUDE. <span>✳</span></p>
+        <div class="summary-photo"><img src="preview/seite-01.jpg" alt="Titelseite des Bieselkalenders 2027"></div>
+        <span class="summary-stamp">GUTE AUSSICHTEN<br><strong>2027</strong> ✳</span>
       </div>
     </section>
 
-    <section class="order-section" id="bestellen">
-      <div class="wrap order-layout">
-        <div class="order-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> SCHÖN, DASS DU DABEI BIST</p>
-          <h2>Ein Platz an<br>deiner <em>Wand?</em></h2>
-          <p>Einfach das Formular ausfüllen und abschicken. So weiß Franz Bescheid und kann deinen Kalender einplanen.</p>
-          <div class="order-reminder"><span>✳</span><p>NICHT VERGESSEN<br><strong>Bestellschluss: 09.12.2026</strong></p></div>
-          <p class="privacy">Deine Angaben werden zur Organisation deiner Bestellung an Google Formulare übermittelt und von Franz eingesehen.</p>
+    <section class="list-section" id="liste">
+      <div class="wrap list-wrap">
+        <p class="eyebrow dark"><span class="eyebrow-line"></span> DIE BESTELLÜBERSICHT</p>
+        <div class="list-heading">
+          <h2>Wer steht<br>auf der <em>Liste?</em></h2>
+          <p>Ein Kalender kostet <strong>4 €</strong>. Falls dein Kalender auf Reisen geht, kommen einmalig <strong>3 € Versand</strong> dazu.</p>
         </div>
-        <div class="form-card">
-          <div class="form-card-header"><span>DEINE BESTELLUNG</span><span>✳</span></div>
-          <div id="form-unavailable" class="form-message" role="status">Das Bestellformular ist noch nicht eingerichtet. Bitte melde dich bei Franz.</div>
-          <iframe id="order-form" title="Bestellformular für den Bieselkalender" hidden></iframe>
-          <p id="form-link-wrap" class="form-fallback" hidden>Formular wird nicht angezeigt? <a id="form-link" target="_blank" rel="noopener noreferrer">Hier direkt öffnen ↗</a></p>
+        <div class="table-wrap">
+          <table>
+            <caption>Bestellmengen und Gesamtpreise einschließlich Versand</caption>
+            <thead><tr><th scope="col">Name</th><th scope="col">Anzahl</th><th scope="col">Versand</th><th scope="col">Gesamt</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Franz</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Basti</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Rosa</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Felix R.</th><td>7</td><td>0 €</td><td>28 €</td></tr>
+              <tr><th scope="row">Simon</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Anderl</th><td>1</td><td>3 €</td><td>7 €</td></tr>
+              <tr><th scope="row">Korbinian</th><td>2</td><td>3 €</td><td>11 €</td></tr>
+              <tr><th scope="row">Undine</th><td>2</td><td>0 €</td><td>8 €</td></tr>
+              <tr><th scope="row">Felix B.</th><td>2</td><td>3 €</td><td>11 €</td></tr>
+              <tr><th scope="row">Moritz</th><td>1</td><td>3 €</td><td>7 €</td></tr>
+              <tr><th scope="row">Thomas</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Jane und Jakob der Meisterbiesler</th><td>3</td><td>0 €</td><td>12 €</td></tr>
+              <tr><th scope="row">Luisa</th><td>2</td><td>0 €</td><td>8 €</td></tr>
+              <tr><th scope="row">Magda</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Simon T.</th><td>2</td><td>0 €</td><td>8 €</td></tr>
+              <tr><th scope="row">Jan</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Barbara</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Fam. Nie</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Stephen</th><td>2</td><td>0 €</td><td>8 €</td></tr>
+              <tr><th scope="row">Dave</th><td>3</td><td>0 €</td><td>12 €</td></tr>
+              <tr><th scope="row">Leidl</th><td>2</td><td>0 €</td><td>8 €</td></tr>
+              <tr><th scope="row">Kevin</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Anne</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Liebherr PLC</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Xenia</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Elke</th><td>4</td><td>0 €</td><td>16 €</td></tr>
+              <tr><th scope="row">Franziska</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Alex</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+              <tr><th scope="row">Wittig</th><td>1</td><td>3 €</td><td>7 €</td></tr>
+              <tr><th scope="row">Lukas</th><td>1</td><td>0 €</td><td>4 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="list-note">Nicht auf der Liste oder etwas stimmt nicht? Melde dich einfach bei Franz. ✳</p>
+      </div>
+    </section>
+
+    <section class="payment-section" id="bezahlen">
+      <div class="wrap payment-layout">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> NOCH EIN KLEINER HANDGRIFF</p>
+          <h2>Geld rüber.<br><em>Vorfreude an.</em></h2>
+          <p>Deinen Gesamtbetrag findest du oben in der Liste. Bitte gib bei der Zahlung deinen Namen an, damit Franz sie zuordnen kann.</p>
+        </div>
+        <div class="payment-card">
+          <span class="payment-label">AM EINFACHSTEN MIT PAYPAL</span>
+          <a class="paypal-link" href="https://paypal.me/Franz-Brodkorb">paypal.me/<br><strong>Franz-Brodkorb</strong> <span aria-hidden="true">↗</span></a>
+          <p>PayPal öffnen und den Betrag aus der Liste eingeben.</p>
+          <div class="payment-divider"></div>
+          <span class="payment-label">ODER GANZ KLASSISCH PER ÜBERWEISUNG</span>
+          <label for="iban">IBAN</label>
+          <div class="iban-row"><input id="iban" type="text" value="DE03733699200000603210" readonly><button id="copy-iban" type="button">Kopieren</button></div>
+          <p id="copy-status" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
   </main>
-  <footer class="footer wrap"><span>✳ &nbsp; BIESELKALENDER 2027</span><span>MIT LIEBE ZUSAMMENGESTELLT.</span></footer>
+  <footer class="footer wrap"><span>✳ &nbsp; BIESELKALENDER 2027</span><span>FÜR DIE SCHÖNEN TAGE DAZWISCHEN.</span></footer>
 </body>
 </html>
